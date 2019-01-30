@@ -1,9 +1,11 @@
-Welcome to the metalsmith-var-replace wiki!
+Welcome to the **metalsmith-var-replace** wiki!
 
-Feature List
+## Feature List
 
-1) Inserting content from another file
+### Inserting content from another file
 
-2) Variable
 
-3) Regex Replacement
+
+### Variable
+
+### Regex Replacement
