@@ -8,7 +8,7 @@ A single Metalsmith/markdown plugin to perform multiple types of replace action 
 
 # Feature List
 
-## Inserting content from another file
+## [Insert content from another file](../insert)
 
 file: copyright.txt
 ```
