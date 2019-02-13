@@ -1,4 +1,10 @@
-Welcome to the **metalsmith-var-replace** wiki!
+Welcome to the **metalsmith-one-replace** wiki!
+
+A single Metalsmith/markdown plugin to perform multiple types of replace action within markdown files. The supported replace functions are:
+
+* Insert content from other file
+* Variable substitution
+* Regex replacement
 
 # Feature List
 
