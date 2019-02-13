@@ -1,0 +1,1 @@
+Standard regular experssion
